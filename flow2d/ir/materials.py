@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Aaron Fang
 """Material canonicalization and ViennaPS Material enum mapping (no commercial parser deps)."""
 from __future__ import annotations

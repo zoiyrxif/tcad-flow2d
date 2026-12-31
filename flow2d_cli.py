@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Aaron Fang
 """Standalone CLI for tcad-flow2d (open-source 2D Boolean + ViennaPS 2D exporter)."""
 from __future__ import annotations

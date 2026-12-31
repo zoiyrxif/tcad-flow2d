@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Aaron Fang
 """Self-contained verification suite for flow2d-viennaps (no commercial TCAD deps)."""
 from __future__ import annotations

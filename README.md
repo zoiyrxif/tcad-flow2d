@@ -8,7 +8,7 @@ See [CHANGELOG.md](CHANGELOG.md) for v1.0.0 release notes.
 
 ## Features
 
-- **Zero commercial dependencies**: No Sentaurus/Synopsys binaries, no `.tdr`/`.grd` readers, no `Application_Library` archives.
+- **Zero commercial dependencies**: Standalone Python package with no commercial TCAD binaries, proprietary mesh readers, or external example archives.
 - **Open Inputs**: Reads plain `DOE CSV + Layout JSON` (`run-doe`) or `Flow IR JSON` (`verify-ir`).
 - **Dual Backends**:
   - `boolean`: Pure Shapely 2D Boolean executor + offline interactive SVG/HTML step viewer (`review.html`).
@@ -30,4 +30,4 @@ python ./out_demo/viennaps_flow2d.py
 
 ## License
 
-MIT License (see [LICENSE](LICENSE)). Not affiliated with Synopsys or ViennaTools/TU Wien.
+MIT + NO CLAUDE License (`MITNC-1.0`, `SPDX-License-Identifier: LicenseRef-MITNC-1.0` — see [LICENSE](LICENSE)). Not affiliated with, endorsed by, or sponsored by ViennaTools or TU Wien.

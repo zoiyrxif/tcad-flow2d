@@ -4,7 +4,7 @@ All notable changes to **tcad-flow2d** are documented in this file.
 
 ## [1.0.0] - 2026-12-31
 
-Initial open-source release under the **MIT License**.
+Initial public release under the **MIT + NO CLAUDE License (MITNC-1.0)**.
 
 ### Added
 - **Open 2D Boolean Engine**: Pure Shapely 2D geometry executor (`run-doe` and `verify-ir`) with strict monotonicity verification and zero commercial TCAD dependencies.

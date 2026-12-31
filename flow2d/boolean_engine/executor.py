@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Aaron Fang
 """Pure 2D Shapely Boolean executor in depth-downward 2D UCS (x=depth down, y=lateral).
 

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Aaron Fang
 """Explicit Boolean DSL formatter and monotonicity validator."""
 from __future__ import annotations

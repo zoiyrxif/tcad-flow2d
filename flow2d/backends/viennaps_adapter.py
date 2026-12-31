@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Aaron Fang
 """ViennaPS 2D (v4.x) backend adapter & Python script exporter for tcad-flow2d.
 

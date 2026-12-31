@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Aaron Fang
 """Core IR dataclasses linking process-flow/DOE commands, lateral windows, and 2D Boolean ops."""
 from __future__ import annotations

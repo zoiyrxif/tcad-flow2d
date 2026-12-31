@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Copyright (c) 2026 Aaron Fang
 """Interactive native-SVG & split-pane HTML viewer for flow2d (SProcess / DOE / Flow IR / TDR).
 
