@@ -1,0 +1,16 @@
+op,mode,material,thickness,coord,angle,mask,note
+init,substrate,Silicon,,0.0,,,Base wafer x=[0 6]
+deposit,isotropic,Oxide,1000A,,,,Hardmask oxide 0.1 um
+etch,anisotropic,Oxide,1100A,,,TR_OPEN,Open trench HM window
+etch,trapezoidal,Silicon,1.8um,,88,TR_OPEN,Main trench directional etch
+etch,isotropic,Silicon,0.2um,,,TR_OPEN,Bottom trench rounding
+strip,full_layer,Oxide,,,,,Strip hardmask oxide
+deposit,isotropic,Oxide,500A,,,,Gate oxide 0.05 um
+deposit,isotropic,PolySilicon,1.0um,,,,Gate poly overfill
+etch,cmp,PolySilicon,,0.08um,,,Planarize and recess poly to 0.08 um
+implant,front,Boron,5e12,,,,Ignored non-geometry step
+anneal,n2,Silicon,,,,,Ignored non-geometry step
+deposit,fill,Oxide,,-0.5um,,,ILD planar oxide to x=-0.5 um
+etch,anisotropic,Oxide,0.6um,,,CT_OPEN,Contact oxide open
+etch,anisotropic,Silicon,0.35um,,,CT_OPEN,Contact silicon trench etch
+deposit,fill,Aluminum,,-0.5um,,,Contact metal plug fill

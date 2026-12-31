@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tcad-flow2d"
+version = "1.0.0"
+description = "Open-source 2D process-flow Boolean geometry engine and ViennaPS 2D exporter."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aaron Fang" }]
+dependencies = [
+    "numpy>=1.24",
+    "shapely>=2.0",
+    "jsonschema>=4.18",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+viennaps = ["ViennaPS>=4.0,<5.0"]
+
+[project.scripts]
+tcad-flow2d = "flow2d_cli:main"
+
+[tool.setuptools]
+py-modules = ["flow2d_cli"]
+
+[tool.setuptools.packages.find]
+include = ["flow2d*"]

@@ -1,0 +1,18 @@
+{
+  "coord_system": "coord.ucs",
+  "domain_y_um": [0.0, 1.5],
+  "windows": {
+    "TR_OPEN": {
+      "left": 0.0,
+      "right": 0.45,
+      "polarity": "positive",
+      "desc": "Half-cell trench opening at left symmetry axis"
+    },
+    "CT_OPEN": {
+      "left": 1.25,
+      "right": 1.5,
+      "polarity": "positive",
+      "desc": "Half-cell contact opening at mesa center"
+    }
+  }
+}
